@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>NordHaus</title>
+<style>
+*{box-sizing:border-box;margin:0;padding:0;font-family:Arial,sans-serif}
+body{background:#0c0d10;color:white}
+.hero{min-height:100vh;padding:60px;display:flex;flex-direction:column;justify-content:center;background:linear-gradient(90deg,rgba(0,0,0,.8),rgba(0,0,0,.2)),url('https://images.unsplash.com/photo-1600585154340-be6161a56a0c') center/cover;animation:zoom 10s infinite alternate}
+.logo{position:absolute;top:30px;left:50px;color:#d4af37;font-size:28px;font-weight:bold}
+.phone{position:absolute;right:50px;top:35px}
+a{color:white;text-decoration:none}
+h1{font-size:64px;max-width:700px;animation:up 1s}
+p{font-size:22px;margin:25px 0;max-width:600px}
+.btn{display:inline-block;background:#d4af37;color:#000;padding:18px 35px;border-radius:40px;font-weight:bold;transition:.3s}
+.btn:hover{transform:translateY(-5px);box-shadow:0 15px 35px #d4af3755}
+section{padding:80px 10%}.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:25px}
+.card{background:#17191f;padding:35px;border-radius:25px;transition:.4s}
+.card:hover{transform:translateY(-10px)}
+.card h3{color:#d4af37;margin-bottom:15px}
+.form{background:#17191f;padding:30px;border-radius:25px}
+input{width:100%;padding:15px;margin:10px 0;background:#0c0d10;color:white;border:1px solid #333;border-radius:10px}
+@keyframes up{from{opacity:0;transform:translateY(40px)}to{opacity:1}}
+@keyframes zoom{from{background-size:100%}to{background-size:110%}}
+</style>
+</head>
+<body>
+
+<div class="hero">
+<div class="logo">NORDHAUS</div>
+<div class="phone"><a href="tel:+79313755732">+7 931 375-57-32</a></div>
+
+<h1>Дом, который создаётся под вашу жизнь</h1>
+<p>Современные загородные дома с гарантией качества.</p>
+
+<a class="btn" href="https://t.me/rokinsf">Получить расчёт</a>
+</div>
+
+<section>
+<h2>Почему мы</h2>
+<div class="cards">
+<div class="card"><h3>12 лет опыта</h3><p>Строим надёжные дома.</p></div>
+<div class="card"><h3>Индивидуально</h3><p>Проекты под клиента.</p></div>
+<div class="card"><h3>Гарантия</h3><p>Контроль каждого этапа.</p></div>
+</div>
+</section>
+
+<section>
+<div class="form">
+<h2>Заявка</h2>
+<p>Свяжитесь с нами в Telegram</p>
+<a class="btn" href="https://t.me/rokinsf">Написать</a>
+</div>
+</section>
+
+</body>
+</html>
